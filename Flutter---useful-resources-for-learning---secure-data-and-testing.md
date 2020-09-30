@@ -41,3 +41,36 @@ https://flutter.dev/docs/cookbook/testing/unit/introduction
 https://developer.android.com/training/testing/fundamentals
 https://flutter.dev/docs/testing
 https://developer.android.com/training/testing/unit-testing
+
+**Testing criteria:**
+
+So its important when considering unit testing that we test the following:
+
+UI and layouts - do they look as per the design? 
+Are all the buttons the same size?
+Colours consistent
+Do the navigation elements consistently appear in the same place on the screens each time the user navigates?
+Screen in horizontal and vertical - do the elements realign? Can the user still use the application? does the layout look odd? 
+Colour contrast - it is good enough for users with poor eyesight?
+Animations - are they consistent?
+Text - is it readable and consistent? is everything spelt correctly - if you are working in english and it's not your main language ask someone who is to check. 
+
+Code:
+Is all the code refactored?
+Frameworks that are not consistently applied need to be removed and refactored and agreed with the team
+Are the files in a logical manner that is considered "good practise"
+Have all unit tests been run? have these tests passed?
+Are all possible errors accounted for? 
+Is there data being passed to the DB which will cause any maintenance issues? How are these documented?
+Security - have security requirements been met? How are these being tested?
+
+
+In software development - test cases are written to test for the most likely user journey. This is often called "The Happy Path". Often the other use cases which catch other user scenarios where the user presses something we dont expect and that throws an error. This is often not considered and causes issues in production.
+
+Other good practise
+Deploy to test environment and do ALL your bug fixing etc in DEV environment before you move to PROD. Make sure you have your environments set up properly.
+
+
+
+
+
